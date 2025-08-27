@@ -1,0 +1,16 @@
+name: Artemis
+version: '1.0'
+main: io.vanibels.artemis.Artemis
+api-version: '1.21'
+prefix: ARTEMIS
+authors: [ Vanibels ]
+description: Other Babybels plugins
+website: www.epsilondev.xyz
+commands:
+  fplace:
+    permission: smp.admin
+    description: Place une structure de fruit
+    usage: fplace {structures}
+  freload:
+    permission: smp.admin
+    description: Reload FileList

@@ -1,0 +1,5 @@
+# Type posible :"nether", "desert", "end", "snow", "forest","ocean","plains","cave","other"
+#nether:
+#    file: nether.schem
+#    type: nether
+
